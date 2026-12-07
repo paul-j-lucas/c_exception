@@ -35,10 +35,11 @@ endif
 AM_CPPFLAGS =			-I$(top_srcdir)/lib -I$(top_builddir)/lib
 LDADD =				$(top_builddir)/lib/libgnu.a
 
-TIDY_FLAGS =			-Xtidy --verbose=f -Xtidy --error=never
-TIDY_CFLAGS =			$(CFLAGS) $(AM_CFLAGS) \
-				$(CPPFLAGS) $(AM_CPPFLAGS) \
-				-D_GL_CONFIG_H_INCLUDED
+TIDY_FLAGS =		-Xtidy --compiler=$(CC) -Xtidy --error=never
+ITIDY_FLAGS =		$(TIDY_FLAGS) -Xtidy --verbose=f
+STIDY_FLAGS =		$(TIDY_FLAGS)
+TIDY_CFLAGS =		$(CFLAGS) $(AM_CFLAGS) $(CPPFLAGS) $(AM_CPPFLAGS) \
+			-D_GL_CONFIG_H_INCLUDED
 
 libc_exception_la_LDFLAGS =	-version-info $(LT_CURRENT):$(LT_REVISION):$(LT_AGE)
 
@@ -53,10 +54,10 @@ c_exception_test_LDADD =	libc_exception.la
 
 TESTS =				$(check_PROGRAMS)
 
-tidy:
-	@for file in *.h *.c; do \
-	  [ ! -f "$$file" ] || \
-	    include-tidy $(TIDY_FLAGS) $(TIDY_CFLAGS) "$$file" || exit $$?; \
-	done
+itidy:
+	@include-tidy $(ITIDY_FLAGS) $(TIDY_CFLAGS) *.[ch]
+
+stidy:
+	@symbol-tidy $(STIDY_FLAGS) $(TIDY_CFLAGS) *.c
 
 # vim:set noet sw=8 ts=8:

@@ -18,8 +18,13 @@
 #       along with this program.  If not, see <http://www.gnu.org/licenses/>.
 ##
 
+##
+# Include-tidy configuration file.
+# See <https://github.com/paul-j-lucas/include-tidy>
+##
+
 [config.h]
+ignore-path = true
 keep = true
-ignore-as-argument = true
 
 # vim:se et sw=4 ts=4:

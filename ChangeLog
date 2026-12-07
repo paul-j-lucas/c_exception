@@ -1,97 +1,108 @@
-2026-07-02  Paul J. Lucas <paul@lucasmail.org>
+2026-12-07  Paul J. Lucas <7366785+paul-j-lucas@users.noreply.github.com>
+
+   * src/Makefile.am, include-tidy.toml, symbol-tidy.toml: Updated for latest
+     include-tidy and symbol-tidy.
+   * configure.ac: Suppressed C23.
+
+2026-08-22  Paul J. Lucas <7366785+paul-j-lucas@users.noreply.github.com>
+
+   * SECURITY.md: Fix URL.
+   * SECURITY.md: Placate pedantic repository-scanning-and-reporting tools.
+
+2026-07-02  Paul J. Lucas <7366785+paul-j-lucas@users.noreply.github.com>
 
    * c_exception.h: Removed incorrect comments about no space being required.
 
-2026-05-27  Paul J. Lucas <paul@lucasmail.org>
+2026-05-27  Paul J. Lucas <7366785+paul-j-lucas@users.noreply.github.com>
 
    * src/Makefile.am: Added -D_GL_CONFIG_H_INCLUDED to TIDY_CFLAGS to work
      around config.h not being included.
 
-2026-05-26  Paul J. Lucas <paul@lucasmail.org>
+2026-05-26  Paul J. Lucas <7366785+paul-j-lucas@users.noreply.github.com>
 
    * src/Makefile.am: Better way to invoke include-tidy from a Makefile.
 
-2026-05-18  Paul J. Lucas <paul@lucasmail.org>
+2026-05-18  Paul J. Lucas <7366785+paul-j-lucas@users.noreply.github.com>
 
    * src/Makefile.am, c_exception.c, c_exception_test.c, include-tidy.toml: Now
      using include-tidy.
 
-2026-02-27  Paul J. Lucas <paul@lucasmail.org>
+2026-02-27  Paul J. Lucas <7366785+paul-j-lucas@users.noreply.github.com>
 
    * configure.ac, src/Makefile.am: Now using LT_CURRENT, etc.
 
-2026-02-06  Paul J. Lucas <paul@lucasmail.org>
+2026-02-06  Paul J. Lucas <7366785+paul-j-lucas@users.noreply.github.com>
 
    * ax_require_defined.m4: Added ax_require_defined.m4.
    * ax_prepend_flag.m4: Added ax_prepend_flag.m4.
    * ax_compiler_vendor.m4: Added ax_compiler_vendor.m4.
 
-2026-02-03  Paul J. Lucas <paul@lucasmail.org>
+2026-02-03  Paul J. Lucas <7366785+paul-j-lucas@users.noreply.github.com>
 
    * Doxyfile: Added PAGE_OUTLINE_PANEL.
 
-2026-01-23  Paul J. Lucas <paul@lucasmail.org>
+2026-01-23  Paul J. Lucas <7366785+paul-j-lucas@users.noreply.github.com>
 
    * configure.ac: Updated version.
    * configure.ac, src/Makefile.am: Now using libtool.
 
-2025-11-15  Paul J. Lucas <paul@lucasmail.org>
+2025-11-15  Paul J. Lucas <7366785+paul-j-lucas@users.noreply.github.com>
 
    * Makefile.am, ax_cflags_warn_all.m4, ax_check_compile_flag.m4,
      update_m4.sh: Added update_m4.sh.
 
-2025-11-01  Paul J. Lucas <paul@lucasmail.org>
+2025-11-01  Paul J. Lucas <7366785+paul-j-lucas@users.noreply.github.com>
 
    * Makefile.am, makedoc.sh: makedoc.sh now takes parameters (copied from
      cdecl).
 
-2025-10-23  Paul J. Lucas <paul@lucasmail.org>
+2025-10-23  Paul J. Lucas <7366785+paul-j-lucas@users.noreply.github.com>
 
    * c_exception_test.c, unit_test.h: s/me/prog_name/
 
-2025-10-20  Paul J. Lucas <paul@lucasmail.org>
+2025-10-20  Paul J. Lucas <7366785+paul-j-lucas@users.noreply.github.com>
 
    * configure.ac: Removed -Wundef.
 
-2025-10-18  Paul J. Lucas <paul@lucasmail.org>
+2025-10-18  Paul J. Lucas <7366785+paul-j-lucas@users.noreply.github.com>
 
    * configure.ac: Removed -Wzero-as-null-pointer-constant -- not valid for C.
    * Makefile.am: Added --no-vc-files.
 
-2025-10-15  Paul J. Lucas <paul@lucasmail.org>
+2025-10-15  Paul J. Lucas <7366785+paul-j-lucas@users.noreply.github.com>
 
    * configure.ac, pjl_check_compile_flag.m4: Added PJL_CHECK_COMPILE_FLAG.
 
-2025-10-06  Paul J. Lucas <paul@lucasmail.org>
+2025-10-06  Paul J. Lucas <7366785+paul-j-lucas@users.noreply.github.com>
 
    * configure.ac: Now letting Autotools add INSTALL.
 
-2025-07-04  Paul J. Lucas <paul@lucasmail.org>
+2025-07-04  Paul J. Lucas <7366785+paul-j-lucas@users.noreply.github.com>
 
    * c_exception_test.c: Added volatile.
    * configure.ac: Added -Wno-empty-body.
    * configure.ac: Added -Wempty-body.
    * c_exception.c: Added unreachable.
 
-2025-05-16  Paul J. Lucas <paul@lucasmail.org>
+2025-05-16  Paul J. Lucas <7366785+paul-j-lucas@users.noreply.github.com>
 
    * Makefile.am: Added missing c_exception.css.
 
-2024-09-01  Paul J. Lucas <paul@lucasmail.org>
+2024-09-01  Paul J. Lucas <7366785+paul-j-lucas@users.noreply.github.com>
 
    * c_exception.c: Removed unnecessary assert().
 
-2024-03-19  Paul J. Lucas <paul@lucasmail.org>
+2024-03-19  Paul J. Lucas <7366785+paul-j-lucas@users.noreply.github.com>
 
    * configure.ac, c_exception.c: cx_set_terminate() & cx_set_xid_matcher() now
      correctly return NULL for their default values.
 
-2024-01-12  Paul J. Lucas <paul@lucasmail.org>
+2024-01-12  Paul J. Lucas <7366785+paul-j-lucas@users.noreply.github.com>
 
    * c_exception.c, c_exception.h: Made cx_terminate() static and removed from
      API.
 
-2023-10-24  Paul J. Lucas <paul@lucasmail.org>
+2023-10-24  Paul J. Lucas <7366785+paul-j-lucas@users.noreply.github.com>
 
    * c_exception.h: s/CX_IMPL_COMMA_SEQ_N/CX_IMPL_HAS_COMMA_N/
    * c_exception.h: Added CX_IMPL_DEF_ARGS().
@@ -102,7 +113,7 @@
      current try block is the one at the head of the list.
    * c_exception.c: Added assert().
 
-2023-10-23  Paul J. Lucas <paul@lucasmail.org>
+2023-10-23  Paul J. Lucas <7366785+paul-j-lucas@users.noreply.github.com>
 
    * c_exception.c, c_exception.h: Now checking try_file and try_line.
    * c_exception.c, c_exception.h: s/file/throw_file/; s/line/throw_line/
@@ -110,7 +121,7 @@
      const.
    * c_exception.c, c_exception.h: s/file/thrown_file/; s/line/thrown_line/
 
-2023-10-20  Paul J. Lucas <paul@lucasmail.org>
+2023-10-20  Paul J. Lucas <7366785+paul-j-lucas@users.noreply.github.com>
 
    * configure.ac: Updated to 1.1.
    * c_exception.c, c_exception.h, c_exception_test.c: 1. Added optional
@@ -119,7 +130,7 @@
      non-const void.
    * c_exception.h: Now using better default argument macros.
 
-2023-10-19  Paul J. Lucas <paul@lucasmail.org>
+2023-10-19  Paul J. Lucas <7366785+paul-j-lucas@users.noreply.github.com>
 
    * c_exception.h: s/ARG_N/ARG_3/
    * c_exception.c, c_exception.h, c_exception_test.c: Fixed rethrowing the
@@ -130,14 +141,14 @@
    * c_exception_test.c: Removed redundant TEST() calls.
    * c_exception.c, c_exception.h: Added try_condition_calls.
 
-2023-10-18  Paul J. Lucas <paul@lucasmail.org>
+2023-10-18  Paul J. Lucas <7366785+paul-j-lucas@users.noreply.github.com>
 
    * c_exception.c: s/cx_impl_try_block_head/tb/
    * c_exception.c: Added assert()s.
    * c_exception.c, c_exception.h: Now insisting that xid != 0.
    * c_exception_test.c: Added test_throw_catch_all().
 
-2023-10-17  Paul J. Lucas <paul@lucasmail.org>
+2023-10-17  Paul J. Lucas <7366785+paul-j-lucas@users.noreply.github.com>
 
    * c_exception.c, c_exception.h: Changed cx_cancel_try() to a macro now
      passing cx_tb behind the scenes so now it will fail to compile outside of
@@ -145,7 +156,7 @@
    * c_exception.c: Now being consistent about using cx_impl_ prefix.
    * c_exception.h: Added warning about VLAs.
 
-2023-10-15  Paul J. Lucas <paul@lucasmail.org>
+2023-10-15  Paul J. Lucas <7366785+paul-j-lucas@users.noreply.github.com>
 
    * c_exception.c, c_exception_test.c: Now resetting cx_exception in
      CX_IMPL_FINALLY case; now checking cx_exception.file in
@@ -156,7 +167,7 @@
    * c_exception.c, c_exception.h: Added cx_current_exception().
    * c_exception.c: Moved popping of cx_try_block_head to CX_IMPL_FINALLY case.
 
-2023-10-14  Paul J. Lucas <paul@lucasmail.org>
+2023-10-14  Paul J. Lucas <7366785+paul-j-lucas@users.noreply.github.com>
 
    * AUTHORS: Initial commit.
    * INSTALL: Initial commit.
@@ -172,7 +183,7 @@
    * c_exception.h: Implementation of `finally` now works correctly with
      setjmp().
 
-2023-10-13  Paul J. Lucas <paul@lucasmail.org>
+2023-10-13  Paul J. Lucas <7366785+paul-j-lucas@users.noreply.github.com>
 
    * c_exception.c, c_exception.h: No longer storing return value of setjmp().
    * c_exception.c, c_exception.h: s/j_buf/env/
